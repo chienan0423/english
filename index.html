@@ -1,0 +1,437 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>英語路線圖</title>
+<meta name="claude:search" content="A1 到 B2 的英語學習網頁：路線圖課程、單字、測驗、流行語、動詞變化。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* layout: level tabs -> route line of stations -> one lesson sheet */
+:root{--bg:#f3f6f8;--card:#fff;--fg:#17232f;--mut:#5b6b7a;--line:#d5dee6;--n5:#14804a;--n4:#1565b8;--n3:#7040a8;--n2:#bd3630;--no:#bd3630;--ok:#14804a;--on:#fff;--n1:#a05a00;--n11:#0b6f75;
+--jp:"Nunito","Noto Sans TC",sans-serif;--tc:"Noto Sans TC",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171e;--card:#19232d;--fg:#e8eef4;--mut:#9dadbc;--line:#2d3b48;--n5:#55c78b;--n4:#69b0f5;--n3:#bd93ec;--n2:#f2847c;--no:#f2847c;--ok:#55c78b;--n1:#e8ab55;--n11:#4fc6cc;--on:#10171e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10171e;--card:#19232d;--fg:#e8eef4;--mut:#9dadbc;--line:#2d3b48;--n5:#55c78b;--n4:#69b0f5;--n3:#bd93ec;--n2:#f2847c;--no:#f2847c;--ok:#55c78b;--n1:#e8ab55;--n11:#4fc6cc;--on:#10171e;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.65 var(--tc);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px;--c:var(--n5)}
+main{max-width:760px;margin:auto}
+h1{font:900 30px/1.2 var(--jp);margin:0}
+h2{font:700 21px/1.4 var(--jp);margin:0 0 4px}
+h3{font-size:15px;margin:0 0 8px;color:var(--c)}
+p{margin:0 0 8px}.mut{color:var(--mut);font-size:13px}
+button,input,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.on{background:var(--c);border-color:var(--c);color:var(--on);font-weight:700}
+input[type=search],select{width:100%}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+.route{list-style:none;margin:16px 0;padding:0}
+.route li{position:relative;padding:0 0 10px 34px}
+.route li::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:6px;background:var(--c)}
+.route li::after{content:"";position:absolute;left:3px;top:18px;width:12px;height:12px;border:3px solid var(--c);border-radius:50%;background:var(--card)}
+.route li.done::after{background:var(--c)}
+.route button{width:100%;text-align:left}.route b{display:block;font-family:var(--jp)}
+.sheet{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:10px;padding:14px;margin:10px 0}
+.ex{display:flex;gap:10px;justify-content:space-between;border-top:1px solid var(--line);padding:8px 0}
+.ex>div{min-width:0}.jp{font:700 17px/1.6 var(--jp)}.kana{font:13px var(--jp);color:var(--c)}
+.say{align-self:center;flex:none;padding:4px 10px;font-size:13px}
+.no{color:var(--no)}.ok{color:var(--ok)}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;font-family:var(--jp)}
+.opt.r{border:2px solid var(--ok)}.opt.w{border:2px solid var(--no)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;white-space:nowrap;font-family:var(--jp)}
+.act{display:flex;flex-direction:column;gap:6px;justify-content:center;flex:none}button:disabled{opacity:.4;cursor:default}.flash{width:100%;min-height:180px;font-size:18px;border:2px solid var(--c)}
+/* shell: header band, segmented levels, bottom tab bar */
+body{padding-block:16px calc(96px + env(safe-area-inset-bottom,0px))}
+.top{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;border-bottom:6px solid var(--c)}
+.top h1{font-size:26px}.top p{margin:4px 0 0}
+.stripe{display:flex;gap:4px;margin-top:10px}.stripe i{flex:1;height:5px;border-radius:5px}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-right,0px))}
+.nav button{flex:1;max-width:130px;border:0;border-radius:12px;padding:8px 0;background:none;font-size:13px;color:var(--mut)}
+.nav button.on{background:var(--c);color:var(--on)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:var(--line);border-radius:12px;padding:4px;margin:12px 0}
+.seg button{border:0;border-radius:9px;background:none;padding:6px 0}.seg button.on{background:var(--c)}
+button,input,select{border-radius:999px}.opt,.route button,.flash,select{border-radius:14px}
+.sheet{border-top-width:1px;border-radius:16px;padding:16px}
+.route button{padding:12px 16px}
+.flash{min-height:240px;font-size:19px;border-radius:22px}.flash .jp{font-size:30px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;color:var(--mut);white-space:nowrap}
+.top{position:relative}.theme{position:absolute;top:12px;right:12px;padding:4px 12px;font-size:12px}.top h1{padding-right:96px}
+.today{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.today b{font:900 20px/1.4 var(--jp)}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.3}
+.route button{display:flex;align-items:center;gap:12px}.route button>div{min-width:0}
+.badge{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--c);color:var(--on);flex:none}
+.mind{position:relative;margin:12px 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding-left:22px}
+.mind svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.hub{position:relative;justify-self:start;margin-left:-22px;background:var(--c);color:var(--on);border-radius:18px;padding:12px 18px;font:900 18px/1.4 var(--jp);text-align:center}
+.node{position:relative;background:var(--card);border:2px solid var(--b);border-radius:14px;overflow:hidden;align-self:center}
+.node h3{margin:0;background:var(--b);color:var(--on);padding:5px 10px;font-size:14px}
+.node .ex{padding:6px 10px;border-color:var(--line)}.node h3+.ex{border-top:0}.node .jp{font-size:15px}.node .ex>div{font-size:13px}.node .say{padding:2px 8px;font-size:12px}
+.node>p{padding:6px 10px;margin:0}.wide{grid-column:1/-1}
+.b0{--b:#c2600f}.b1{--b:#1565b8}.b2{--b:#14804a}.b3{--b:#7040a8}.b4{--b:#bd3630}.b5{--b:#0b7a80}
+
+:root[data-theme="dark"] .b0{--b:#f0a056}:root[data-theme="dark"] .b1{--b:#69b0f5}:root[data-theme="dark"] .b2{--b:#55c78b}:root[data-theme="dark"] .b3{--b:#bd93ec}:root[data-theme="dark"] .b4{--b:#f2847c}:root[data-theme="dark"] .b5{--b:#4fc6cc}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .b0{--b:#f0a056}:root:not([data-theme="light"]) .b1{--b:#69b0f5}:root:not([data-theme="light"]) .b2{--b:#55c78b}:root:not([data-theme="light"]) .b3{--b:#bd93ec}:root:not([data-theme="light"]) .b4{--b:#f2847c}:root:not([data-theme="light"]) .b5{--b:#4fc6cc}}
+@media(min-width:640px){main.wide-map{max-width:980px}.mind{grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);column-gap:36px;padding-left:0}.hub{grid-column:2;justify-self:stretch;margin:0;align-self:center}.node.l{grid-column:1}.node.r{grid-column:3}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Nunito:wght@600;700;900&display=swap">
+<main>
+<header class="top"><button class="theme" id="theme" data-a="theme"></button><h1>英語路線圖</h1><p class="mut">A1 → C2 課程、多益與英檢單字庫，加上流行語</p><div class="stripe" aria-hidden="true"><i style="background:var(--n5)"></i><i style="background:var(--n4)"></i><i style="background:var(--n3)"></i><i style="background:var(--n2)"></i><i style="background:var(--n1)"></i><i style="background:var(--n11)"></i></div></header>
+<nav class="nav" id="tabs" aria-label="功能"></nav>
+<div id="view"></div>
+<p class="mut">單字分級：CEFR-J Wordlist 1.5（東京外國語大學投野研究室，經 Open Language Profiles）。中文與音標：ECDICT（MIT 授權），機器轉繁體。多益字表：TOEIC Service List 1.2、NGSL（Browne 等，CC BY-SA 4.0）。C1–C2：Octanove Vocabulary Profile（CC BY-SA 4.0）。分級僅供學習參考。</p>
+</main>
+<script>
+// L(level,category,title,intro,blocks[[head,ex...]],wrong,right,why,memo,quiz[[q,answer,d1,d2,why]])
+const D=[];
+const L=(lv,cat,t,intro,blocks,bad,good,why,memo,quiz)=>D.push({lv,cat,t,intro,blocks,bad,good,why,memo,quiz});
+
+L(5,"發音","字尾 s 與 ed","字尾發音看前一個音是有聲還是無聲。",
+[["s 念 /s/","He likes cats.|他喜歡貓。"],["s 念 /z/","She has two dogs.|她有兩隻狗。"],["es 念 /ɪz/","He watches TV.|他看電視。"],["ed 念 /t/","I walked home.|我走路回家。"],["ed 念 /ɪd/","I needed help.|我需要幫忙。"]],
+"I work yesterday.","I worked yesterday.","過去的事要加 ed，輕輕念出 /t/ 也不能省。","t、d 後面的 ed 才多一個音節。",
+[["wanted 的 ed 念什麼？","/ɪd/","/t/","/d/","t 結尾後念 /ɪd/。"],["laughed 的 ed 念什麼？","/t/","/d/","/ɪd/","前面是無聲音 /f/。"]]);
+L(5,"文法","be 動詞和一般動詞","一句話只要一個主要動詞，am/is/are 不能亂加。",
+[["be：身分、狀態","I am a student.|我是學生。","The soup is hot.|湯很燙。"],["一般動詞：動作、喜好","I like coffee.|我喜歡咖啡。"],["否定","I'm not tired.|我不累。","I don't know.|我不知道。"],["疑問","Are you ready?|準備好了嗎？","Do you live here?|你住這裡嗎？"]],
+"I am agree with you.","I agree with you.","agree 本身是動詞，不需要 am。","形容詞用 be，動作用 do。",
+[["She ___ very kind.","is","does","has","形容詞前用 be。"],["___ you like tea?","Do","Are","Is","like 是一般動詞。"]]);
+L(5,"冠詞介系詞","a、an、the","第一次提到用 a/an，雙方都知道是哪個用 the。",
+[["a：子音開頭","I have a bike.|我有一台腳踏車。"],["an：母音開頭","I waited for an hour.|我等了一小時。"],["the：指定的那個","Close the door, please.|請關門。"],["不加冠詞","I play basketball.|我打籃球。","She goes to school by bus.|她搭公車上學。"]],
+"She is a honest person.","She is an honest person.","honest 的 h 不發音，開頭是母音。","看的是發音，不是字母。",
+[["___ university","a","an","不加","開頭念 /ju/，是子音。"],["I play ___ piano.","the","a","an","樂器常加 the。"]]);
+L(5,"冠詞介系詞","in、on、at","範圍越小越精準：in 大、on 中、at 點。",
+[["時間","in July|在七月","on Monday|在星期一","at seven o'clock|在七點"],["地點","in Taipei|在台北","on the second floor|在二樓","at the bus stop|在公車站"],["固定說法","at night|在晚上","in the morning|在早上","on the weekend|在週末"]],
+"I was born on 2000.","I was born in 2000.","年份範圍大，用 in。","年月用 in，日子用 on，鐘點用 at。",
+[["___ Friday morning","on","in","at","有指定星期幾就用 on。"],["___ noon","at","in","on","正午是一個時間點。"]]);
+L(5,"動詞時態","現在簡單式","講習慣和事實；第三人稱單數加 s。",
+[["習慣","I get up at six.|我六點起床。"],["第三人稱單數","My father works in a bank.|我爸爸在銀行工作。"],["否定","He doesn't eat meat.|他不吃肉。"],["事實","Water boils at 100 degrees.|水在一百度沸騰。"]],
+"He don't likes fish.","He doesn't like fish.","doesn't 之後用原形。","s 只出現一次：does 有了，動詞就不加。",
+[["She ___ English.","studies","study","studys","子音加 y，去 y 加 ies。"],["Does he ___ here?","work","works","working","助動詞後用原形。"]]);
+L(5,"中式英文","開開關關","中文直翻最容易出錯的日常動詞。",
+[["開電器 turn on","Turn on the light.|開燈。"],["看電視 watch","I watch TV after dinner.|我晚餐後看電視。"],["看書 read","I'm reading a book.|我在看書。"],["吃藥 take","Take the medicine after meals.|飯後吃藥。"]],
+"Please open the light.","Please turn on the light.","open 用於門窗、盒子，電器用 turn on。","有開關的就用 turn on/off。",
+[["關冷氣","turn off the AC","close the AC","shut the AC door","電器用 turn off。"],["看電影","watch a movie","look a movie","read a movie","看影片用 watch。"]]);
+
+L(4,"動詞時態","過去式與現在完成式","有明確過去時間用過去式；跟現在有關用 have + p.p.",
+[["過去式","I saw him yesterday.|我昨天看到他。"],["完成式：經驗","Have you ever been to Japan?|你去過日本嗎？"],["完成式：持續","I've lived here for five years.|我住這裡五年了。"],["完成式：剛完成","I've just finished.|我剛做完。"]],
+"I have seen him yesterday.","I saw him yesterday.","yesterday 是明確過去時間，不用完成式。","看到 ago、yesterday、last 就用過去式。",
+[["I ___ here since 2020.","have worked","work","am working","since 表示持續到現在。"],["She ___ two days ago.","left","has left","leaves","ago 用過去式。"]]);
+L(4,"動詞時態","未來的說法","will、be going to、現在進行式語氣不同。",
+[["臨時決定 will","I'll get it.|我來拿（接）。"],["早有打算","I'm going to study abroad.|我打算出國念書。"],["已安排","I'm meeting Amy tonight.|我今晚和 Amy 有約。"],["時刻表","The train leaves at nine.|火車九點開。"]],
+"If it will rain, we will stay home.","If it rains, we will stay home.","if 子句用現在式代替未來。","if、when 後面不放 will。",
+[["電話響了：I ___ answer it.","'ll","'m going to","am","臨時決定用 will。"],["When he ___, call me.","arrives","will arrive","arrived","時間子句用現在式。"]]);
+L(4,"文法","可數與不可數","不可數名詞不加 s，量詞另外說。",
+[["不可數","I need some information.|我需要一些資訊。","She gave me good advice.|她給我很好的建議。"],["計量","a piece of furniture|一件家具"],["many / much","How many chairs?|幾張椅子？","How much money?|多少錢？"]],
+"I have many homeworks.","I have a lot of homework.","homework 不可數。","information、advice、furniture、homework 都不加 s。",
+[["two ___ of paper","pieces","piece","papers","量詞可數。"],["How ___ time do we have?","much","many","few","time 這裡不可數。"]]);
+L(4,"文法","比較級與最高級","短字加 er/est，長字用 more/most。",
+[["比較級","Today is hotter than yesterday.|今天比昨天熱。"],["長形容詞","This one is more expensive.|這個比較貴。"],["最高級","She's the tallest in our class.|她是班上最高的。"],["不規則","My English is getting better.|我的英文越來越好。"],["一樣","He's as tall as me.|他跟我一樣高。"]],
+"This is more better.","This is much better.","better 已經是比較級。","加強比較級用 much、a lot。",
+[["bad 的比較級","worse","badder","more bad","不規則變化。"],["the ___ movie","most interesting","interestingest","more interesting","長字最高級用 most。"]]);
+L(4,"中式英文","無聊還是覺得無聊","ing 形容事物，ed 形容人的感受。",
+[["ed：感覺","I'm bored.|我覺得好無聊。","I'm interested in art.|我對藝術有興趣。"],["ing：引起感覺","The class is boring.|這堂課很無聊。","That's exciting news.|那消息真令人興奮。"]],
+"I am very boring.","I am very bored.","boring 是說自己很無趣。","人的心情用 ed。",
+[["The trip was ___.","exciting","excited","excite","旅行引起感受。"],["I'm ___ about it.","confused","confusing","confuse","我的感受用 ed。"]]);
+L(4,"會話書信","旅行會話","點餐、問路、購物常用句。",
+[["問路","Could you tell me how to get to the station?|請問車站怎麼走？"],["點餐","Can I have the check, please?|麻煩結帳。","For here or to go?|內用還是外帶？"],["購物","Can I try this on?|可以試穿嗎？"],["求助","Could you say that again?|可以再說一次嗎？","I think I'm lost.|我好像迷路了。"]],
+"I want a coffee.","I'd like a coffee, please.","I want 聽起來直接，服務場合用 I'd like。","請求開頭用 Could I / Can I。",
+[["「內用」","for here","inside eat","for inside use","店員常問 For here or to go?"],["「可以刷卡嗎」","Can I pay by card?","Can I brush card?","Can card pay me?","用 pay by card。"]]);
+
+L(3,"文法","被動語態","重點在「被怎樣」時用 be + p.p.",
+[["現在","English is spoken here.|這裡通英語。"],["過去","My bike was stolen.|我的腳踏車被偷了。"],["完成","The work has been done.|工作已經完成。"],["請人做","I had my hair cut.|我去剪了頭髮。"]],
+"The accident was happened last night.","The accident happened last night.","happen 是不及物動詞，沒有被動。","沒有受詞的動詞不能變被動。",
+[["The room ___ every day.","is cleaned","cleans","is cleaning","房間被打掃。"],["I had my car ___.","repaired","repair","to repair","have + 物 + p.p."]]);
+L(3,"文法","假設語氣","和事實相反時，時態往前退一格。",
+[["可能發生","If I have time, I'll call you.|有空我就打給你。"],["與現在相反","If I were you, I'd take it.|我是你就接受。"],["與過去相反","If I had known, I would have come.|早知道我就來了。"],["wish","I wish I could swim.|真希望我會游泳。"]],
+"If I would have money, I would buy it.","If I had money, I would buy it.","if 子句不放 would。","事實相反：現在用過去式，過去用 had p.p.",
+[["If she ___ here, she'd help.","were","is","will be","與現在事實相反。"],["I wish I ___ harder then.","had studied","studied","study","對過去的遺憾。"]]);
+L(3,"文法","關係子句","用 who、which、that 把兩句接起來。",
+[["人 who","The man who lives next door is a chef.|住隔壁的男人是廚師。"],["物 which/that","This is the book that I told you about.|這就是我跟你說的書。"],["所有格 whose","I know a girl whose dad is a pilot.|我認識一個爸爸是機師的女生。"],["地點 where","This is the café where we met.|這是我們相遇的咖啡店。"]],
+"The man who he called me is my boss.","The man who called me is my boss.","who 已經代替了主詞。","關代後不要重複代名詞。",
+[["a friend ___ car is red","whose","who","which","表示「他的」。"],["the city ___ I grew up","where","which","who","後面是完整句，表地點。"]]);
+L(3,"動詞時態","動名詞還是不定詞","有些動詞後面只能接其中一種。",
+[["接 V-ing","I enjoy cooking.|我喜歡做菜。","She avoided answering.|她避而不答。"],["接 to V","I decided to quit.|我決定辭職。"],["意思不同","I stopped smoking.|我戒菸了。","I stopped to smoke.|我停下來抽根菸。"],["介系詞後","Thanks for coming.|謝謝你來。"]],
+"I look forward to hear from you.","I look forward to hearing from you.","這個 to 是介系詞。","look forward to 後面接 V-ing。",
+[["Do you mind ___ the window?","opening","to open","open","mind 接動名詞。"],["I hope ___ you soon.","to see","seeing","see","hope 接不定詞。"]]);
+L(3,"中式英文","雖然所以只能選一個","中文成對的連接詞，英文只用一邊。",
+[["although","Although it rained, we went out.|雖然下雨，我們還是出門了。"],["but","It rained, but we went out.|下雨了，但我們出門了。"],["because","I stayed home because I was sick.|因為生病，我待在家。"],["so","I was sick, so I stayed home.|我生病了，所以待在家。"]],
+"Because I was busy, so I didn't call.","I was busy, so I didn't call.","because 和 so 不能同句成對。","一個連接詞接兩句就夠。",
+[["Although he's rich, ___.","he isn't happy","but he isn't happy","so he isn't happy","前面已有連接詞。"],["___ the rain","Despite","Although","Because","名詞前用 despite。"]]);
+L(3,"會話書信","工作 Email","先寒暄、講目的、最後說下一步。",
+[["開頭","I hope you're doing well.|希望您一切都好。"],["目的","I'm writing to ask about the schedule.|來信想詢問時程。"],["附件","Please find the file attached.|檔案請見附件。"],["請求","Could you get back to me by Friday?|可否週五前回覆我？"],["結尾","Best regards,|謹上"]],
+"Please reply me ASAP.","Could you reply to me as soon as possible?","reply 要接 to，直接催促也顯得不客氣。","請求用 Could you，給明確日期更好。",
+[["寄附件","I've attached the report.","I've added you the report file up.","I attach to report.","attach 是附加檔案。"],["reply ___ me","to","不加","at","reply to 某人。"]]);
+
+L(2,"文法","倒裝句","否定詞放句首，助動詞跑到主詞前。",
+[["Never","Never have I seen such a thing.|我從沒見過這種事。"],["Not only","Not only did he sing, but he also danced.|他不但唱歌還跳舞。"],["Only then","Only then did I understand.|那時我才明白。"],["省略 if","Had I known, I would have stayed.|早知道我就留下了。"]],
+"Never I have been so happy.","Never have I been so happy.","否定詞開頭要倒裝。","想成疑問句的語序。",
+[["Rarely ___ late.","is he","he is","he does","否定副詞開頭。"],["___ you need help, call us.","Should","Would","Might","Should 開頭等於 if。"]]);
+L(2,"文法","分詞構句","兩句主詞相同時，可以精簡成一句。",
+[["主動","Walking home, I saw a fox.|走回家時我看到一隻狐狸。"],["被動","Built in 1900, the house is still standing.|這間房子建於 1900 年，至今仍在。"],["先發生","Having finished work, we went out.|下班後我們出去了。"]],
+"Walking home, the rain started.","Walking home, I got caught in the rain.","分詞的主詞必須是主句主詞。","問自己：是誰在做這個動作？",
+[["___ from space, Earth looks blue.","Seen","Seeing","To see","地球是被看。"],["___ lost, he asked for help.","Being","Be","Been","表示原因。"]]);
+L(2,"中式英文","假朋友與誤用字","看似懂，其實意思不同。",
+[["actually＝其實","Actually, I disagree.|其實我不同意。"],["eventually＝最後終於","We eventually found it.|我們最後找到了。"],["economic / economical","a small, economical car|省錢的小車"],["sensible / sensitive","That's a sensible choice.|那是明智的選擇。"]],
+"I'm very convenient on Friday.","Friday is convenient for me.","convenient 形容事物或時間，不形容人。","問方便：Is Friday OK for you?",
+[["「敏感的」","sensitive","sensible","sensational","sensible 是明智。"],["「目前」","currently","actually","eventually","actually 是其實。"]]);
+L(2,"會話書信","委婉表達意見","不直接說 No，聽起來更專業。",
+[["緩和","I'm afraid that won't work.|恐怕行不通。"],["部分同意","I see your point, but I have a concern.|我懂你的意思，但有個顧慮。"],["建議","Would it make sense to wait?|先等一下是否比較好？"],["拒絕","I'd love to, but I can't make it.|很想去但沒辦法。"]],
+"You are wrong.","I see it a bit differently.","直接說對方錯很衝。","先承認對方，再說自己的看法。",
+[["最委婉的拒絕","I'm afraid I can't.","No way.","I don't want.","I'm afraid 緩和語氣。"],["「恕我直言」","With all due respect","Respect all","With my respect you","固定說法。"]]);
+L(2,"文法","常用片語動詞","口語裡比單字更常出現。",
+[["put off：延後","They put off the meeting.|會議延期了。"],["come up with：想出","She came up with a great idea.|她想到好點子。"],["run out of：用完","We've run out of milk.|牛奶喝完了。"],["look into：調查","We'll look into it.|我們會查一下。"],["代名詞放中間","Turn it down.|把它關小聲。"]],
+"Please turn down it.","Please turn it down.","受詞是代名詞要放在中間。","it、them 夾在動詞和副詞之間。",
+[["「忍受」","put up with","put off with","look up to","固定片語。"],["「取消」","call off","call up","call on","call off 是取消。"]]);
+
+L(1,"文法","強調句型","用 It is…that 或 What… 把重點拉出來。",
+[["It 強調句","It was the price that put me off.|讓我卻步的是價格。"],["What 強調句","What I need is a break.|我需要的是休息。"],["All 強調","All I want is an answer.|我只想要一個答覆。"],["do 強調","I did lock the door.|我真的有鎖門。"]],
+"What I need it is a rest.","What I need is a rest.","What 子句本身就是主詞，不用再加 it。","要強調什麼，就把它放到框架裡。",
+[["It was Tom ___ broke the vase.","who","what","which he","強調人用 who 或 that。"],["___ surprised me was his calm.","What","That","Which","What 引導名詞子句。"]]);
+L(1,"文法","混合假設語氣","條件和結果的時間不同時，兩邊時態分開看。",
+[["過去條件，現在結果","If I had taken that job, I'd be in London now.|當初接了那份工作，我現在就在倫敦了。"],["現在條件，過去結果","If I were more careful, I wouldn't have lost it.|我要是細心一點，就不會弄丟了。"],["But for","But for your help, we would have failed.|要不是你幫忙，我們早就失敗了。"]],
+"If I had slept earlier, I wouldn't have been tired now.","If I had slept earlier, I wouldn't be tired now.","now 表示現在的結果，用 would + 原形。","先看兩邊各是什麼時間。",
+[["If he had studied, he ___ a doctor now.","would be","would have been","will be","現在的結果。"],["___ the rain, we'd have gone.","But for","Unless","Despite of","But for 是「要不是」。"]]);
+L(1,"中式英文","易混淆的進階字","拼法或意思相近，用錯會差很多。",
+[["affect / effect","The delay affected our plans.|延誤影響了我們的計畫。","The effect was immediate.|效果立刻出現。"],["imply / infer","Are you implying I'm wrong?|你在暗示我錯了嗎？","I inferred that from her tone.|我從她的語氣推斷出來的。"],["comprise","The team comprises five people.|團隊由五人組成。"]],
+"The team is comprised by five people.","The team comprises five people.","comprise 的主詞是整體，傳統用法不寫 comprised by。","說話者 imply，聽話者 infer。",
+[["The new law will ___ prices.","affect","effect","effort","影響通常用動詞 affect。"],["From your smile, I ___ you passed.","infer","imply","refer","由線索推斷用 infer。"]]);
+L(1,"會話書信","正式寫作語氣","用精確的動詞取代口語說法。",
+[["find out → ascertain","We are trying to ascertain the cause.|我們正設法查明原因。"],["go up → increase","Costs increased sharply.|成本急遽上升。"],["about → regarding","I am writing regarding your proposal.|來信是關於您的提案。"],["避免絕對","This may suggest a trend.|這或許顯示一種趨勢。"]],
+"The results are kind of really good.","The results are highly encouraging.","kind of、really 太口語。","一個精確的字勝過兩個模糊的字。",
+[["較正式的「要求」","request","ask for stuff","wanna get","request 適合書信。"],["學術上較保留的說法","This suggests","This totally proves","This is 100% why","研究結論常保留空間。"]]);
+L(1,"文法","名詞化","把動作變成名詞，句子更精簡正式。",
+[["decide → decision","The decision was made yesterday.|決定是昨天做的。"],["fail → failure","The failure to act was costly.|未採取行動的代價很高。"],["grow → growth","We expect steady growth.|我們預期穩定成長。"]],
+"The company's expand was rapid.","The company's expansion was rapid.","所有格後面要接名詞。","正式文件適用，聊天不必硬用。",
+[["analyze 的名詞","analysis","analyzation","analyzement","analysis 是標準形式。"],["the ___ of the plan","approval","approve","approving to","冠詞後接名詞。"]]);
+L(1,"中式英文","搭配詞","母語者習慣固定組合，直翻常常不對。",
+[["make","make a decision|做決定"],["do","do research|做研究"],["heavy","heavy traffic|交通壅塞"],["strong","strong coffee|濃咖啡"],["raise","raise concerns|提出疑慮"]],
+"We did a big progress.","We made great progress.","progress 搭配 make，而且不可數。","背單字時連動詞一起背。",
+[["___ an effort","make","do","take up","make an effort 是努力。"],["___ rain","heavy","big","strong","大雨用 heavy rain。"]]);
+
+L(11,"文法","假設語氣現在式","建議、要求、必要等子句用原形動詞。",
+[["suggest that","I suggest that he leave now.|我建議他現在離開。"],["essential that","It is essential that she be informed.|務必讓她知情。"],["demand that","They demanded that the report not be released.|他們要求不得公開報告。"],["固定說法","Be that as it may, we must go on.|即便如此，我們仍須繼續。"]],
+"It is vital that he is told at once.","It is vital that he be told at once.","正式用法在 vital that 後用原形。英式口語也常聽到 is 或 should be。","that 子句裡動詞不變化。",
+[["We insist that she ___ present.","be","is being","will be","要求句用原形。"],["___ that as it may","Be","Being","Been","固定說法。"]]);
+L(11,"文法","進階倒裝","讓步和條件句的書面倒裝。",
+[["as 讓步","Strange as it may seem, it's true.|雖然聽起來奇怪，但這是真的。"],["So…that","So great was the noise that we left.|噪音大到我們離開了。"],["Were…to","Were he to resign, chaos would follow.|萬一他辭職，將會大亂。"],["Little","Little did they know.|他們渾然不知。"]],
+"So great the noise was that we left.","So great was the noise that we left.","So + 形容詞放句首時要倒裝。","書面和演講常見，日常少用。",
+[["Try as I ___, I can't recall.","might","must","should","try as I might 表示儘管很努力。"],["Such ___ her anger that she shook.","was","did","being","Such was… 倒裝。"]]);
+L(11,"中式英文","語意的細微差別","意思接近，褒貶和強度不同。",
+[["thrifty / stingy","She's thrifty, not stingy.|她是節儉，不是小氣。"],["confident / arrogant","He sounded arrogant.|他聽起來很自大。"],["childlike / childish","a childlike sense of wonder|孩子般的好奇心"],["disinterested","a disinterested judge|公正無私的法官"]],
+"Her childish curiosity makes her a great scientist.","Her childlike curiosity makes her a great scientist.","childish 是幼稚（貶），childlike 是天真（褒）。","選字前想想是稱讚還是批評。",
+[["褒義的「省錢」","thrifty","stingy","miserly","thrifty 是正面的。"],["正式寫作的 disinterested","公正無私","沒興趣","很疲倦","沒興趣宜用 uninterested。"]]);
+L(11,"會話書信","弦外之音","客氣話的實際意思常比字面強。",
+[["quite（英式）","It's quite good.|還算不錯（未必是大力稱讚）。"],["with respect","With respect, I disagree.|恕我直言，我不同意。"],["interesting","That's an interesting idea.|這想法很特別（有時表示保留）。"],["not ideal","The timing is not ideal.|時機很不理想。"]],
+"Your plan is wrong and risky.","I wonder whether we've fully considered the risks.","高階溝通常用提問代替否定。","看語氣和情境，不只看字面。",
+[["「not ideal」常暗示","有明顯問題","非常完美","完全沒意見","是委婉的批評。"],["較委婉的質疑","I wonder whether…","You're wrong that…","No, because…","用提問緩和。"]]);
+L(11,"文法","修辭技巧","演說和評論常用的手法。",
+[["低調陳述 litotes","It's no small achievement.|這是了不起的成就。"],["對比","It is not a cost but an investment.|這不是成本，而是投資。"],["三項排比","We need time, trust and patience.|我們需要時間、信任和耐心。"],["矛盾修飾","a deafening silence|震耳欲聾的沉默"]],
+"She likes reading, to swim and cycles.","She likes reading, swimming and cycling.","排比的項目詞性要一致。","並列的東西用同一種形式。",
+[["「not bad at all」意思是","相當好","很糟","普普通通偏差","雙重否定表肯定。"],["哪句排比正確？","fast, cheap and safe","fast, cheaply and safety","speed, cheap and safely","三項都是形容詞。"]]);
+L(11,"中式英文","道地慣用語","看字面猜不到，整組記。",
+[["a double-edged sword","Fame is a double-edged sword.|名氣是雙面刃。"],["the elephant in the room","Money was the elephant in the room.|錢是大家避而不談的問題。"],["read between the lines","Read between the lines.|要聽出弦外之音。"],["move the goalposts","They keep moving the goalposts.|他們一直改標準。"]],
+"We should open the sky window and speak.","Let's be completely frank.","「打開天窗說亮話」不能直翻。","不確定就用直白說法。",
+[["「break the ice」","打破僵局","打破冰塊賠錢","冷處理","化解初次見面的尷尬。"],["「once in a blue moon」","很少發生","每個月一次","心情憂鬱時","極少見。"]]);
+
+const V="be|was/were|been|是,have|had|had|有,do|did|done|做,go|went|gone|去,come|came|come|來,get|got|gotten|得到,make|made|made|製作,take|took|taken|拿,see|saw|seen|看見,know|knew|known|知道,think|thought|thought|想,say|said|said|說,tell|told|told|告訴,give|gave|given|給,find|found|found|找到,leave|left|left|離開,feel|felt|felt|感覺,bring|brought|brought|帶來,buy|bought|bought|買,begin|began|begun|開始,keep|kept|kept|保持,hold|held|held|握住,write|wrote|written|寫,stand|stood|stood|站,hear|heard|heard|聽見,mean|meant|meant|意指,meet|met|met|遇見,run|ran|run|跑,pay|paid|paid|付款,sit|sat|sat|坐,speak|spoke|spoken|說話,lie|lay|lain|躺,lay|laid|laid|放置,lead|led|led|帶領,read|read|read|閱讀,grow|grew|grown|成長,lose|lost|lost|遺失,fall|fell|fallen|掉落,send|sent|sent|寄送,build|built|built|建造,understand|understood|understood|理解,draw|drew|drawn|畫,break|broke|broken|打破,spend|spent|spent|花費,cut|cut|cut|切,rise|rose|risen|上升,drive|drove|driven|開車,wear|wore|worn|穿,choose|chose|chosen|選擇,eat|ate|eaten|吃,drink|drank|drunk|喝,sleep|slept|slept|睡,swim|swam|swum|游泳,sing|sang|sung|唱,fly|flew|flown|飛,teach|taught|taught|教,catch|caught|caught|抓住,sell|sold|sold|賣,forget|forgot|forgotten|忘記".split(",").map(s=>s.split("|"));
+const $=id=>document.getElementById(id);
+let done=[];try{done=JSON.parse(localStorage.getItem("done")||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem("done",JSON.stringify(done))}catch(e){}};
+let tab="路線",level=5,cat="全部",q="",cur=null,card=null,flip=false,quiz=null;
+const W={},werr={};let wq="",pos="全部",page=0,qmode="單字";
+let known=[];try{known=JSON.parse(localStorage.getItem("known")||"[]")}catch(e){}
+const saveK=()=>{try{localStorage.setItem("known",JSON.stringify(known))}catch(e){}};
+const esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const LV={5:"A1",4:"A2",3:"B1",2:"B2",1:"C1",11:"C2",6:"多益核心",7:"多益基礎",8:"初級",9:"中級",10:"中高級"};
+const FILES={5:["a1"],4:["a2"],3:["b1"],2:["b2"],1:["c1"],11:["c2"],6:["toeic"],7:["basic"],8:["a1","a2"],9:["b1"],10:["b2"]};
+const DECKS={"分級 A1–C2":[5,4,3,2,1,11],"多益 TOEIC":[6,7],"全民英檢":[8,9,10]};
+const CLR={6:3,7:4,8:5,9:4,10:3};
+let deck="分級 A1–C2",wlv=5;
+try{const d=JSON.parse(localStorage.getItem("deck"));if(DECKS[d]){deck=d;wlv=DECKS[d][0]}}catch(e){}
+const key=w=>w[0]+"|"+w[1];
+function load(n){
+ if(W[n]||W["p"+n])return;W["p"+n]=1;werr[n]=false;
+ Promise.all(FILES[n].map(f=>fetch(`${f}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(a=>a.flat()).then(d=>{W[n]=d;W["p"+n]=0;render()}).catch(()=>{W["p"+n]=0;werr[n]=true;render()});
+}
+const wait=n=>werr[n]?`<p>${LV[n]} 單字讀取失敗。<button data-a="reload">重試</button></p>`:"<p>單字載入中…</p>";
+function words(){
+ const k=wq.trim().toLowerCase();
+ let r=(k?DECKS[deck]:[wlv]).flatMap(n=>(W[n]||[]).map(w=>[...w,n]));
+ return r.filter(w=>(pos==="全部"||w[3]===pos)&&(!k||(w[0]+w[2]).toLowerCase().includes(k)));
+}
+function wlist(){
+ const r=words(),pages=Math.max(1,Math.ceil(r.length/40));page=Math.min(page,pages-1);
+ return`<p class="mut">共 ${r.length} 字・第 ${page+1}／${pages} 頁</p>`+r.slice(page*40,page*40+40).map(w=>`<div class="ex"><div><div class="jp" lang="en">${esc(w[0])}</div><div class="kana">${esc(w[1])}</div><div>${esc(w[2])} <span class="mut">${LV[w[4]]}・${w[3]}</span></div></div><div class="act"><button class="say" data-a="say" data-v="${esc(w[0])}">▶ 聽</button><button class="say ${known.includes(key(w))?"on":""}" data-a="known" data-v="${esc(key(w))}">${known.includes(key(w))?"✓ 記住":"記住了"}</button></div></div>`).join("")+`<div class="row"><button data-a="page" data-v="-1" ${page?"":"disabled"}>← 上一頁</button><button data-a="page" data-v="1" ${page<pages-1?"":"disabled"}>下一頁 →</button></div>`;
+}
+function vquiz(n){
+ return shuffle(W[n]).slice(0,10).map(w=>{const o=new Set([w[2]]);for(const x of shuffle(W[n].filter(x=>x[3]===w[3])).concat(shuffle(W[n]))){if(o.size>3)break;o.add(x[2])}
+ return{t:`${esc(w[0])} 是什麼意思？`,a:w[2],why:`音標：${esc(w[1])}`,o:shuffle([...o]),pick:null}});
+}
+let S=null,serr=false,sload=false,scat="全部";
+function loadS(){if(sload)return;sload=true;fetch("slang.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{S=d;render()}).catch(()=>{serr=true;sload=false;render()})}
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const root=document.documentElement,hostTheme=root.getAttribute("data-theme");
+let theme=get("theme","auto"),daily=get("daily",{}),days=get("days",[]);
+function applyTheme(){
+ const t=theme==="auto"?hostTheme:theme;
+ t?root.setAttribute("data-theme",t):root.removeAttribute("data-theme");
+ $("theme").textContent={auto:"◐ 自動",light:"☀ 淺色",dark:"☾ 深色"}[theme];
+}
+const ymd=(off=0)=>{const d=new Date();d.setDate(d.getDate()-off);return`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`};
+const streak=()=>{let i=days.includes(ymd())?0:1,n=0;while(days.includes(ymd(i))){n++;i++}return n};
+function todaySet(n){
+ if(daily.date!==ymd())daily={date:ymd(),sets:{}};
+ if(!daily.sets[n]){const q=shuffle(W[n].filter(w=>!known.includes(key(w)))).slice(0,10).map(key);daily.sets[n]={total:q.length,q};put("daily",daily)}
+ return daily.sets[n];
+}
+function todayCard(){
+ const t=daily.date===ymd()&&daily.sets[wlv],left=t?t.q.length:10;
+ return`<section class="sheet today"><div><b>今日 10 字</b><div class="mut">${LV[wlv]}・${t&&!left?"今天完成了":`剩 ${left} 字`}・連續 ${streak()} 天</div></div><button class="on" data-a="tab" data-v="今日">${t&&!left?"看看":t?"繼續":"開始"}</button></section>`;
+}
+function todayView(){
+ if(!werr[wlv])load(wlv);
+ if(!W[wlv])return wait(wlv);
+ const t=todaySet(wlv),w=W[wlv].find(x=>key(x)===t.q[0]);
+ if(!w)return`<section class="sheet"><h2>${t.total?"今天的 "+t.total+" 字完成了":"這一級的字都記住了"}</h2><p>連續學習 ${streak()} 天。</p><p class="mut">明天會換新的一組。也可以切換級數再學一組。</p></section>`;
+ const done=t.total-t.q.length;
+ return`<p class="mut">第 ${done+1}／${t.total} 字・點卡片看答案</p><div class="bar"><i style="width:${done/t.total*100}%"></i></div><div class="row"><button class="flash" data-a="flip"><span class="jp" lang="en">${esc(w[0])}</span>${flip?`<br><span class="kana">${esc(w[1])}</span><br>${esc(w[2])}（${w[3]}）`:""}</button></div><div class="row"><button data-a="say" data-v="${esc(w[0])}">▶ 聽</button><button data-a="again">再看一次</button><button class="on" data-a="learned">記住了</button></div>`;
+}
+const P={
+路線:'<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/>',
+單字:'<path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zv14"/>',
+測驗:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 13l2.5 2.5 4.5-5"/>',
+流行語:'<path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/>',
+工具:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',
+發音假名:'<path d="M4 10v4h4l5 4V6L8 10zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
+助詞:'<path d="M9 15l6-6M10 6l2-2a4 4 0 0 1 6 6l-2 2M14 18l-2 2a4 4 0 0 1-6-6l2-2"/>',
+動詞變化:'<path d="M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4"/>',
+文法:'<rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="14" width="8" height="6" rx="1"/><path d="M11 7h6v7"/>',
+漢字陷阱:'<path d="M12 3l10 17H2zM12 10v4M12 17h.01"/>',
+敬語會話:'<path d="M3 4h12v9H8l-5 4zM18 9h3v11l-4-3h-6v-1"/>'};
+P.發音=P.發音假名;P.冠詞介系詞=P.助詞;P.動詞時態=P.動詞變化;P.中式英文=P.漢字陷阱;P.會話書信=P.敬語會話;
+const icon=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${P[n]||""}</svg>`;
+let view=get("view","map");
+function mind(d){
+ const n=d.blocks.length,half=Math.ceil(n/2);
+ const nodes=d.blocks.map(([t,...e],i)=>`<section class="node b${i%6} ${i<half?"l":"r"}" data-row="${i<half?i+1:i-half+1}"><h3>${i+1}　${t}</h3>${e.map(ex).join("")}</section>`).join("");
+ return`<div class="mind" data-rows="${half}"><svg class="links" aria-hidden="true"></svg><div class="hub">${d.t}</div>${nodes}</div>`;
+}
+function draw(){
+ const m=document.querySelector(".mind");if(!m)return;
+ const wide=matchMedia("(min-width:640px)").matches,hub=m.querySelector(".hub"),rows=+m.dataset.rows;
+ hub.style.gridRow=wide?`1 / span ${rows}`:"";
+ m.querySelectorAll(".node").forEach(x=>x.style.gridRow=wide?x.dataset.row:"");
+ const o=m.getBoundingClientRect(),h=hub.getBoundingClientRect();
+ const last=[...m.querySelectorAll(".node")].pop().getBoundingClientRect();
+ m.querySelector(".links").innerHTML=(wide?"":`<path d="M8 ${h.bottom-o.top-10}V${last.top-o.top+8}" fill="none" stroke="${getComputedStyle(hub).backgroundColor}" stroke-width="3"/>`)+[...m.querySelectorAll(".node")].map(x=>{
+  const r=x.getBoundingClientRect(),y=r.top-o.top+18,col=getComputedStyle(x).borderTopColor;let path;
+  if(wide){const left=x.classList.contains("l"),x1=(left?h.left:h.right)-o.left,y1=h.top-o.top+h.height/2,x2=(left?r.right:r.left)-o.left,mx=(x1+x2)/2;path=`M${x1} ${y1}C${mx} ${y1} ${mx} ${y} ${x2} ${y}`}
+  else path=`M8 ${y-10}Q8 ${y} 18 ${y}H${r.left-o.left}`;
+  return`<path d="${path}" fill="none" stroke="${col}" stroke-width="3" stroke-linecap="round"/>`}).join("");
+}
+addEventListener("resize",draw);
+if(document.fonts)document.fonts.ready.then(draw);
+const col=n=>document.body.style.setProperty("--c",`var(--n${CLR[n]||n})`);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const btns=(list,now,act)=>list.map(x=>`<button class="${x===now?"on":""}" data-a="${act}" data-v="${x}">${typeof x=="number"?LV[x]:x}</button>`).join("");
+function ex(s){const[j,z]=s.split("|");return`<div class="ex"><div><div class="jp" lang="en">${j}</div><div>${z}</div></div><button class="say" data-a="say" data-v="${esc(j)}" aria-label="朗讀">▶ 聽</button></div>`}
+const qset=(items)=>items.map(([t,a,b,c,why])=>({t,a,why,o:shuffle([a,b,c]),pick:null}));
+const qhtml=()=>quiz.map((x,i)=>`<div class="sheet"><p class="jp">${i+1}. ${x.t}</p>${x.o.map((o,j)=>`<button class="opt ${x.pick===null?"":o===x.a?"r":o===x.pick?"w":""}" data-a="ans" data-v="${i},${j}">${o}${x.pick!==null&&o===x.a?"　✓":x.pick===o?"　✗":""}</button>`).join("")}${x.pick!==null?`<p class="${x.pick===x.a?"ok":"no"}">${x.pick===x.a?"答對了。":"再記一下。"}${x.why}</p>`:""}</div>`).join("");
+const pool=()=>D.filter(d=>d.lv===level);
+
+function render(){
+ $("tabs").innerHTML=btns(["路線","單字","測驗","流行語","工具"],({今日:"路線",單字庫:"單字",單字卡:"單字",動詞速查:"工具",讀書計畫:"工具",級數說明:"工具"})[tab]||tab,"tab");
+ $("tabs").innerHTML=$("tabs").innerHTML.replace(/>(路線|單字|測驗|流行語|工具)</g,(m,t)=>`>${icon(t)}<span>${t}</span><`);
+ col(cur!==null?D[cur].lv:["單字庫","單字卡","今日"].includes(tab)||(tab==="測驗"&&qmode==="單字")?wlv:level);
+ let h="";
+ const levels=`<div class="seg">${btns([5,4,3,2,1,11],level,"lv")}</div>`;
+ const wl=`<div class="seg">${Object.keys(DECKS).map(d=>`<button class="${d===deck?"on":""}" data-a="deck" data-v="${d}">${d}</button>`).join("")}</div><div class="seg">${btns(DECKS[deck],wlv,"wlv")}</div>`+(deck==="全民英檢"?`<p class="mut">依 CEFR 程度對應（初級 A1–A2、中級 B1、中高級 B2），不是 LTTC 官方字表。</p>`:deck==="多益 TOEIC"?`<p class="mut">核心：TOEIC Service List。基礎：New General Service List 常用字。</p>`:"");
+ const sub=l=>`<div class="seg">${btns(l,tab,"tab")}</div>`;
+ if(cur!==null){
+  const d=D[cur];
+  h=`<div class="row"><button data-a="back">← 回路線</button></div><h2>${d.t}</h2><p class="mut">${LV[d.lv]}・${d.cat}</p><p>${d.intro}</p>`+
+  `<div class="seg"><button class="${view==="map"?"on":""}" data-a="view" data-v="map">心智圖</button><button class="${view==="list"?"on":""}" data-a="view" data-v="list">清單</button></div>`+
+  (view==="map"?mind(d):d.blocks.map(([t,...e],i)=>`<section class="sheet"><h3>${i+1}　${t}</h3>${e.map(ex).join("")}</section>`).join(""))+
+  `<section class="sheet"><h3>常錯示範</h3><p class="jp no">✗ ${d.bad}</p><p class="jp ok">✓ ${d.good}</p><p>${d.why}</p></section><section class="sheet"><h3>記住</h3><p>${d.memo}</p></section><h3>兩題確認</h3>${qhtml()}<div class="row"><button class="${done.includes(d.t)?"on":""}" data-a="done">${done.includes(d.t)?"✓ 已蓋章（點一下取消）":"讀完了，蓋章"}</button>${D[cur+1]?`<button data-a="open" data-v="${cur+1}">下一站 →</button>`:""}</div>`;
+ }else if(tab==="路線"){
+  const n=pool().filter(d=>done.includes(d.t)).length;
+  h=levels+`<div class="row"><button data-a="tab" data-v="級數說明">ⓘ A1–C2 是什麼？</button></div>`+todayCard()+`<p class="mut">${LV[level]} 已完成 ${n}／${pool().length} 站</p><div class="bar"><i style="width:${n/pool().length*100}%"></i></div><div class="row"><input type="search" id="q" placeholder="搜尋全部級數：時態、冠詞、Email…" value="${q.replace(/"/g,"&quot;")}"></div><div class="row">${btns(["全部",...new Set(D.map(d=>d.cat))],cat,"cat")}</div><ul class="route" id="list">${list()}</ul>`;
+ }else if(tab==="今日"){
+  h=wl+todayView();
+ }else if(tab==="流行語"){
+  if(!S&&!serr)loadS();
+  h=`<p class="mut">聊天和社群用語。正式場合、面試、商務信件別用。熱度變得很快，整理於 2026 年 12 月。</p>`+(S?`<div class="row">${btns(["全部",...new Set(S.map(x=>x[0]))],scat,"scat")}</div>`+S.filter(x=>scat==="全部"||x[0]===scat).map(([c,w,z,e,ez,st])=>`<section class="sheet"><div class="ex" style="border:0;padding:0"><div><div class="jp" lang="en">${w}</div><div>${z} <span class="tag">${st}</span></div></div><button class="say" data-a="say" data-v="${esc(w)}">▶ 聽</button></div>${ex(e+"|"+ez)}</section>`).join(""):serr?'<p>讀取失敗。<button data-a="sreload">重試</button></p>':"<p>載入中…</p>");
+ }else if(tab==="單字庫"){
+  DECKS[deck].forEach(n=>{if(!werr[n])load(n)});
+  h=sub(["單字庫","單字卡"])+wl+`<div class="row"><input type="search" id="wq" placeholder="搜尋全部級數：英文或中文" value="${esc(wq)}"></div><div class="row">${btns(["全部","名","動","形","副","其他"],pos,"pos")}</div><div class="sheet" id="wl">${W[wlv]?wlist():wait(wlv)}</div>`;
+ }else if(tab==="單字卡"){
+  if(!werr[wlv])load(wlv);
+  if(!W[wlv])h=sub(["單字庫","單字卡"])+wl+wait(wlv);
+  else{
+   const left=W[wlv].filter(w=>!known.includes(key(w)));
+   if(!card){card=left[Math.random()*left.length|0]||null;flip=false}
+   h=sub(["單字庫","單字卡"])+wl+`<p class="mut">先猜意思，再翻面。剩 ${left.length}／${W[wlv].length} 字沒記住。</p>`+(card?`<button class="flash" data-a="flip"><span class="jp" lang="en">${esc(card[0])}</span>${flip?`<br><span class="kana">${esc(card[1])}</span><br>${esc(card[2])}（${card[3]}）`:""}</button><div class="row"><button data-a="say" data-v="${esc(card[0])}">▶ 聽</button><button data-a="got">記住了</button><button data-a="next">下一張 →</button></div>`:`<p>這一級全部記住了。到單字庫可以取消標記。</p>`);
+  }
+ }else if(tab==="測驗"){
+  const v=qmode==="單字";
+  if(v&&!werr[level])load(wlv);
+  if(!quiz&&(!v||W[wlv]))quiz=v?vquiz(wlv):qset(shuffle(pool().flatMap(d=>d.quiz)).slice(0,5));
+  h=`<div class="row">${btns(["單字","文法"],qmode,"qmode")}</div>`+(v?wl:levels);
+  if(!quiz)h+=wait(wlv);
+  else{const a=quiz.filter(x=>x.pick!==null),s=a.filter(x=>x.pick===x.a).length;
+  h+=`<p>隨機 ${quiz.length} 題。目前答對 ${s}／${a.length}</p>${qhtml()}<div class="row"><button data-a="requiz">換一組</button></div>`}
+ }else if(tab==="級數說明"){
+  h=sub(["動詞速查","讀書計畫","級數說明"])+`<p>A1 到 C2 是 CEFR（歐洲共同語文參考架構）的分級，國際上常用來描述語言能力。分成 A、B、C 三大段，各有兩級，越後面越進階。</p>`+[[5,"入門","打招呼、自我介紹、簡單問答","無對應級別","120 以上"],[4,"基礎","購物、問路等日常事務","初級","225 以上"],[3,"中級","旅行大致沒問題，能講經驗和想法","中級","550 以上"],[2,"中高級","能流暢討論，看懂一般文章和工作內容","中高級","785 以上"],[1,"高級","在學術和職場上靈活表達","高級","945 以上"],[11,"精通","接近母語者","優級","多益測不到這一級"]].map(([n,name,can,g,t])=>`<section class="sheet" style="--c:var(--n${n});border-left:6px solid var(--c)"><h3>${LV[n]}・${name}</h3><p>${can}</p><p class="mut">全民英檢：${g}<br>多益聽讀總分：${t}</p></section>`).join("")+`<p class="mut">考試對照是大約值，只供參考。多益分數依 ETS 公布的聽力、閱讀 CEFR 最低分加總。本頁「全民英檢初級」字庫包含 A1 和 A2 的字。</p>`;
+ }else if(tab==="動詞速查"){
+  h=sub(["動詞速查","讀書計畫","級數說明"])+`<p class="mut">不規則動詞三態，選一個看變化和例句框架。</p><select id="verb" aria-label="動詞">${V.map((v,i)=>`<option value="${i}">${v[0]}　${v[3]}</option>`).join("")}</select><div class="sheet tw" id="vt"></div>`;
+ }else{
+  h=sub(["動詞速查","讀書計畫","級數說明"])+`<p>建議順序：每週 5 天讀新站或複習，每天約 30 分鐘。</p>`+[["第 1–3 週","A1","發音、be 動詞、冠詞、介系詞、現在式"],["第 4–6 週","A2","過去與完成式、未來、可數不可數、比較級、旅行會話"],["第 7–9 週","B1","被動、假設、關係子句、動名詞、工作 Email"],["第 10–12 週","B2","倒裝、分詞構句、誤用字、委婉表達、片語動詞"],["第 13–15 週","C1","強調句、混合假設、易混淆字、正式寫作、名詞化、搭配詞"],["第 16–18 週","C2","假設語氣現在式、進階倒裝、語感差別、弦外之音、修辭、慣用語"]].map(([w,l,t])=>`<section class="sheet"><h3>${w}・${l}</h3><p>${t}</p><p class="mut">每週：3 天讀新站、1 天單字卡、1 天測驗。</p></section>`).join("")+`<p class="mut">這是重點整理，不是任何考試的完整範圍，級數分類為學習參考。</p>`;
+ }
+ $("view").innerHTML=h;
+ const mn=document.querySelector("main");if(mn)mn.className=cur!==null&&view==="map"?"wide-map":"";
+ draw();
+ if($("verb"))table();
+}
+function list(){
+ const k=q.trim().toLowerCase();
+ const r=D.map((d,i)=>[d,i]).filter(([d])=>(k?JSON.stringify(d).toLowerCase().includes(k):d.lv===level)&&(cat==="全部"||d.cat===cat));
+ return r.map(([d,i])=>`<li class="${done.includes(d.t)?"done":""}" style="--c:var(--n${d.lv})"><button data-a="open" data-v="${i}"><span class="badge">${icon(d.cat)}</span><div><b>${d.t}</b><span class="mut">${LV[d.lv]}・${d.cat}${done.includes(d.t)?"・已蓋章":""}</span></div></button></li>`).join("")||"<p>這裡沒有符合的站。換個分類、級數或關鍵字試試。</p>";
+}
+function table(){const[b,p,pp,z]=V[$("verb").value],t=b==="be"?"am / is / are":b;const R=[["原形",t],["過去式",p],["過去分詞",pp],["現在分詞",({be:"being",have:"having",make:"making",take:"taking",come:"coming",give:"giving",leave:"leaving",write:"writing",run:"running",sit:"sitting",begin:"beginning",get:"getting",cut:"cutting",swim:"swimming",lose:"losing",rise:"rising",drive:"driving",choose:"choosing",forget:"forgetting",lie:"lying",see:"seeing"})[b]||b+"ing"]];$("vt").innerHTML=`<h3>${b}・${z}</h3><table>${R.map(([f,x])=>`<tr><th>${f}</th><td lang="en">${x}</td><td><button class="say" data-a="say" data-v="${x.replace(/ \/ /g,", ")}">▶</button></td></tr>`).join("")}</table>`}
+document.addEventListener("input",e=>{if(e.target.id==="q"){q=e.target.value;$("list").innerHTML=list()}if(e.target.id==="wq"){wq=e.target.value;page=0;$("wl").innerHTML=wlist()}});
+document.addEventListener("change",e=>{if(e.target.id==="verb")table()});
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-a]");if(!b)return;
+ const{a,v}=b.dataset;
+ if(a==="say"){
+  if(!window.speechSynthesis){b.textContent="此瀏覽器無法朗讀";return}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(v);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u);return;
+ }
+ let top=false;
+ if(a==="tab"){tab=v==="單字"?"單字庫":v==="工具"?"動詞速查":v;top=true;cur=quiz=card=null;flip=false;page=0}
+ else if(a==="lv"){level=+v;if(deck==="分級 A1–C2")wlv=level;quiz=card=null;flip=false;page=0}
+ else if(a==="deck"){deck=v;wlv=DECKS[v][0];put("deck",v);quiz=card=null;flip=false;page=0}
+ else if(a==="wlv"){wlv=+v;quiz=card=null;flip=false;page=0}
+ else if(a==="cat")cat=v;
+ else if(a==="open"){cur=+v;quiz=qset(D[cur].quiz);top=true}
+ else if(a==="back"){level=D[cur].lv;cur=quiz=null;top=true}
+ else if(a==="done"){const t=D[cur].t;done=done.includes(t)?done.filter(x=>x!==t):[...done,t];save()}
+ else if(a==="flip")flip=!flip;
+ else if(a==="next")card=null;
+ else if(a==="requiz")quiz=null;
+ else if(a==="theme"){theme={auto:"light",light:"dark",dark:"auto"}[theme];put("theme",theme);applyTheme();return}
+ else if(a==="again"){const t=todaySet(wlv);t.q.push(t.q.shift());put("daily",daily);flip=false}
+ else if(a==="learned"){const t=todaySet(wlv),k=t.q.shift();if(!known.includes(k)){known.push(k);saveK()}put("daily",daily);flip=false;
+  if(!t.q.length&&!days.includes(ymd())){days.push(ymd());put("days",days)}}
+ else if(a==="view"){view=v;put("view",v)}
+ else if(a==="scat")scat=v;
+ else if(a==="sreload")serr=false;
+ else if(a==="pos"){pos=v;page=0}
+ else if(a==="page"){page+=+v;$("wl").innerHTML=wlist();$("wl").scrollIntoView();return}
+ else if(a==="known"){known=known.includes(v)?known.filter(x=>x!==v):[...known,v];saveK();$("wl").innerHTML=wlist();return}
+ else if(a==="got"){known.push(key(card));saveK();card=null}
+ else if(a==="reload"){for(const n in werr)werr[n]=false}
+ else if(a==="qmode"){qmode=v;quiz=null}
+ else if(a==="ans"){const[i,j]=v.split(",").map(Number);if(quiz[i].pick===null)quiz[i].pick=quiz[i].o[j]}
+ render();if(top)scrollTo(0,0);
+});
+applyTheme();render();
+</script>
+
+</body></html>
